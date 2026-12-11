@@ -1,0 +1,27 @@
+{% extends 'restaurant/base.html' %}
+{% load static %}
+
+{% block title %}{{ restaurant_name }} - Menu{% endblock %}
+
+{% block content %}
+<section class="page-banner">
+    <h2>Our Menu ({{ menu_items|length }} Signature Dishes)</h2>
+    <p>Prepared fresh to order using single-origin spices, cold-pressed oils, and seasonal coastal produce.</p>
+</section>
+
+<section class="menu-grid">
+    {% for item in menu_items %}
+    <article class="menu-card">
+        <img src="{% static item.image %}" alt="{{ item.name }}">
+        <div class="menu-card-body">
+            <div class="menu-meta">
+                <span class="category-badge">{{ item.category }}</span>
+                <span class="price-tag">{{ item.price }}</span>
+            </div>
+            <h3>{{ item.name }}</h3>
+            <p>{{ item.description }}</p>
+        </div>
+    </article>
+    {% endfor %}
+</section>
+{% endblock %}

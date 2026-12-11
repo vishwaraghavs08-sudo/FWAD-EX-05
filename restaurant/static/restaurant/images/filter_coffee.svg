@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+
+    <linearGradient id="bg_filter_coffee.svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#451A03"/>
+      <stop offset="100%" stop-color="#290F02"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#bg_filter_coffee.svg)"/>
+  <ellipse cx="300" cy="238" rx="175" ry="155" fill="#000000" fill-opacity="0.18"/>
+  <circle cx="300" cy="225" r="160" fill="#F59E0B" stroke="#D97706" stroke-width="5"/>
+  
+  <circle cx="300" cy="225" r="132" fill="#FEF3C7"/>
+  <circle cx="300" cy="225" r="95" fill="#D97706"/>
+  <circle cx="300" cy="225" r="82" fill="#78350F"/>
+  <circle cx="300" cy="225" r="72" fill="#92400E"/>
+  <ellipse cx="285" cy="205" rx="34" ry="18" fill="#FEF3C7" fill-opacity="0.75"/>
+  <circle cx="330" cy="245" r="9" fill="#FEF3C7" fill-opacity="0.7"/>
+</svg>

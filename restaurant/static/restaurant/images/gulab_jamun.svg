@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+
+    <linearGradient id="bg_gulab_jamun.svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#581C87"/>
+      <stop offset="100%" stop-color="#3B0764"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#bg_gulab_jamun.svg)"/>
+  <ellipse cx="300" cy="238" rx="175" ry="155" fill="#000000" fill-opacity="0.18"/>
+  <circle cx="300" cy="225" r="160" fill="#D97706" stroke="#D97706" stroke-width="5"/>
+  
+  <circle cx="300" cy="225" r="132" fill="#FEF3C7"/>
+  <circle cx="300" cy="225" r="115" fill="#FDE68A"/>
+  <circle cx="255" cy="215" r="40" fill="#7C2D12"/>
+  <circle cx="345" cy="210" r="40" fill="#9A3412"/>
+  <circle cx="300" cy="270" r="40" fill="#78350F"/>
+  <circle cx="255" cy="200" r="6" fill="#84CC16"/>
+  <circle cx="345" cy="195" r="6" fill="#84CC16"/>
+  <circle cx="300" cy="255" r="6" fill="#84CC16"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+
+    <linearGradient id="bg_idli.svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#0D261C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#bg_idli.svg)"/>
+  <ellipse cx="300" cy="238" rx="175" ry="155" fill="#000000" fill-opacity="0.18"/>
+  <circle cx="300" cy="225" r="160" fill="#15803D" stroke="#D97706" stroke-width="5"/>
+  
+  <circle cx="300" cy="225" r="142" fill="#22C55E" fill-opacity="0.35"/>
+  <circle cx="235" cy="215" r="52" fill="#FFFBEB" stroke="#E2E8F0" stroke-width="3"/>
+  <circle cx="335" cy="185" r="50" fill="#FFFBEB" stroke="#E2E8F0" stroke-width="3"/>
+  <circle cx="345" cy="275" r="46" fill="#EA580C" stroke="#FDE68A" stroke-width="4"/>
+  <circle cx="235" cy="300" r="32" fill="#FEF3C7" stroke="#CBD5E1" stroke-width="3"/>
+</svg>

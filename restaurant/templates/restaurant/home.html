@@ -1,0 +1,43 @@
+{% extends 'restaurant/base.html' %}
+{% load static %}
+
+{% block title %}{{ restaurant_name }} - Home{% endblock %}
+
+{% block content %}
+<section class="hero-banner">
+    <img src="{% static 'restaurant/images/banner.jpg' %}" alt="Spice &amp; Ember Signature Coastal Feast">
+    <div class="hero-overlay">
+        <span class="hero-tag">Weekend Special</span>
+        <h2>30% Off This Weekend</h2>
+        <p>Experience heirloom South Indian and coastal delicacies slow-cooked with freshly roasted spices, stone-ground chutneys, and warm hospitality.</p>
+        <a href="{% url 'menu' %}" class="btn-primary">Explore Our Menu</a>
+    </div>
+</section>
+
+<section class="home-grid">
+    <article class="feature-card">
+        <h3>Our New Menu</h3>
+        <img src="{% static 'restaurant/images/dosa.jpg' %}" alt="Ghee Roast Masala Dosa">
+        <p>Discover twelve handcrafted dishes ranging from crisp ghee roast dosas and Malabar biryani to Chettinad prawn roast and saffron gulab jamun.</p>
+        <a href="{% url 'menu' %}" class="card-link">See our new menu &rarr;</a>
+    </article>
+
+    <article class="feature-card">
+        <h3>Book a Table</h3>
+        <img src="{% static 'restaurant/images/dining_hall.svg' %}" alt="Spice &amp; Ember Dining Room">
+        <p>Reserve a cozy corner table for family dinners, weekend coastal feasts, or private celebrations in our warm brass-lit dining hall.</p>
+        <a href="{% url 'contact' %}" class="card-link">Book your table now &rarr;</a>
+    </article>
+
+    <article class="feature-card">
+        <h3>Opening Hours</h3>
+        <img src="{% static 'restaurant/images/opening_hours.svg' %}" alt="Opening Hours">
+        <p>We serve freshly prepared breakfast, lunch thalis, filter coffee, and coastal dinner specials seven days a week.</p>
+        <ul class="hours-list">
+            <li><strong>Mon - Fri:</strong> 11:00 AM - 10:00 PM</li>
+            <li><strong>Saturday:</strong> 10:00 AM - 11:00 PM</li>
+            <li><strong>Sunday:</strong> 10:00 AM - 9:30 PM</li>
+        </ul>
+    </article>
+</section>
+{% endblock %}

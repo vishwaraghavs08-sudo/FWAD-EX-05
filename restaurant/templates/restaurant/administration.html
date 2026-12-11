@@ -1,0 +1,22 @@
+{% extends 'restaurant/base.html' %}
+{% load static %}
+
+{% block title %}{{ restaurant_name }} - Administration{% endblock %}
+
+{% block content %}
+<section class="page-banner">
+    <h2>Administration &amp; Culinary Leadership</h2>
+    <p>Meet the dedicated leadership and culinary team behind {{ restaurant_name }}.</p>
+</section>
+
+<section class="team-grid">
+    {% for member in team_members %}
+    <article class="team-card">
+        <img src="{% static member.image %}" alt="{{ member.name }}">
+        <h3>{{ member.name }}</h3>
+        <div class="designation">{{ member.designation }}</div>
+        <p class="bio">{{ member.bio }}</p>
+    </article>
+    {% endfor %}
+</section>
+{% endblock %}

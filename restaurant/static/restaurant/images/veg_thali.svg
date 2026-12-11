@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+
+    <linearGradient id="bg_veg_thali.svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#422006"/>
+      <stop offset="100%" stop-color="#271203"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#bg_veg_thali.svg)"/>
+  <ellipse cx="300" cy="238" rx="175" ry="155" fill="#000000" fill-opacity="0.18"/>
+  <circle cx="300" cy="225" r="160" fill="#E2E8F0" stroke="#D97706" stroke-width="5"/>
+  
+  <circle cx="300" cy="225" r="140" fill="#F8FAFC"/>
+  <circle cx="230" cy="160" r="36" fill="#EA580C" stroke="#CBD5E1" stroke-width="4"/>
+  <circle cx="310" cy="145" r="36" fill="#16A34A" stroke="#CBD5E1" stroke-width="4"/>
+  <circle cx="385" cy="185" r="36" fill="#F59E0B" stroke="#CBD5E1" stroke-width="4"/>
+  <circle cx="375" cy="270" r="36" fill="#FEF3C7" stroke="#CBD5E1" stroke-width="4"/>
+  <circle cx="275" cy="255" r="56" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="3"/>
+  <circle cx="200" cy="245" r="30" fill="#FDE68A" stroke="#CBD5E1" stroke-width="3"/>
+</svg>

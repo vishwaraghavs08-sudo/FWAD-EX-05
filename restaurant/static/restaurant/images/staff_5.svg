@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+
+    <linearGradient id="pbg_staff_5.svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C2D12"/>
+      <stop offset="100%" stop-color="#431407"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#pbg_staff_5.svg)"/>
+  <circle cx="200" cy="200" r="175" fill="#FFFFFF" fill-opacity="0.06"/>
+  <path d="M90 400 C95 315, 145 288, 200 288 C255 288, 305 315, 310 400 Z" fill="#F8FAFC"/>
+  <rect x="148" y="305" width="104" height="95" rx="10" fill="#D97706"/>
+  <path d="M135 165 C125 220, 130 275, 155 290 L245 290 C270 275, 275 220, 265 165 Z" fill="#1F2937"/>
+  <rect x="178" y="248" width="44" height="52" rx="16" fill="#D8A175"/>
+  <circle cx="200" cy="188" r="56" fill="#D8A175"/>
+  <path d="M144 176 C146 122, 254 122, 256 176 C235 152, 165 152, 144 176 Z" fill="#1F2937"/>
+  
+  <circle cx="177" cy="186" r="5" fill="#111827"/>
+  <circle cx="223" cy="186" r="5" fill="#111827"/>
+  
+  
+  <path d="M182 214 Q200 228 218 214" fill="none" stroke="#7C2D12" stroke-width="4" stroke-linecap="round"/>
+</svg>

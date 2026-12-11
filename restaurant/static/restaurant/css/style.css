@@ -1,0 +1,499 @@
+/* =========================================================
+   Spice & Ember Restaurant - Hand-written CSS (No Libraries)
+   Color Scheme:
+     Primary Deep Forest Green : #1B4332
+     Accent Forest Mid         : #2D6A4F
+     Secondary Saffron Gold    : #D97706
+     Soft Gold Highlight       : #FDE68A
+     Warm Cream Background     : #FAF7F2
+     Card Surface White        : #FFFFFF
+     Dark Espresso Text        : #1F2937
+     Muted Slate Text          : #4B5563
+     Warm Sand Border          : #E5E0D8
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #FAF7F2;
+    color: #1F2937;
+    line-height: 1.6;
+}
+
+.site-container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 20px 24px 32px;
+}
+
+/* Header */
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 12px 0 18px;
+}
+
+.site-logo {
+    width: 68px;
+    height: 68px;
+}
+
+.brand-text h1 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+    color: #1B4332;
+    text-transform: uppercase;
+}
+
+.brand-text p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    color: #D97706;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #1B4332;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(27, 67, 50, 0.16);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 20px;
+}
+
+.navbar a {
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    color: #FAF7F2;
+    font-size: 0.98rem;
+    font-weight: bold;
+    padding: 8px 22px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background-color: #D97706;
+    color: #FFFFFF;
+}
+
+/* Hero Banner (Home Page) */
+.hero-banner {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 28px;
+    min-height: 290px;
+    display: flex;
+    align-items: center;
+    background-color: #1B4332;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.14);
+}
+
+.hero-banner img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    padding: 44px 36px;
+    background: linear-gradient(90deg, rgba(27, 67, 50, 0.88) 0%, rgba(27, 67, 50, 0.58) 58%, rgba(27, 67, 50, 0.28) 100%);
+    color: #FFFFFF;
+}
+
+.hero-tag {
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #D97706;
+    color: #FFFFFF;
+    font-size: 0.78rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+}
+
+.hero-overlay h2 {
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+    color: #FDE68A;
+}
+
+.hero-overlay p {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 600px;
+    font-size: 1rem;
+    color: #FAF7F2;
+    margin-bottom: 18px;
+}
+
+.btn-primary {
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #D97706;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.92rem;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #B45309;
+}
+
+/* Home 3-Column Feature Grid */
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.feature-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E0D8;
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.feature-card h3 {
+    font-size: 1.35rem;
+    color: #1B4332;
+    margin-bottom: 12px;
+}
+
+.feature-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    border: 1px solid #E5E0D8;
+}
+
+.feature-card p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.93rem;
+    color: #4B5563;
+    margin-bottom: 14px;
+}
+
+.hours-list {
+    list-style: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+    color: #1F2937;
+    margin-top: auto;
+    padding-top: 8px;
+    border-top: 1px dashed #E5E0D8;
+}
+
+.hours-list li {
+    padding: 3px 0;
+}
+
+.card-link {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: auto;
+    color: #D97706;
+    font-weight: bold;
+    font-size: 0.92rem;
+    text-decoration: none;
+}
+
+.card-link:hover {
+    text-decoration: underline;
+    color: #1B4332;
+}
+
+/* Page Headings (Menu / Administration / Contact) */
+.page-banner {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E0D8;
+    border-left: 6px solid #D97706;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+}
+
+.page-banner h2 {
+    font-size: 1.75rem;
+    color: #1B4332;
+    margin-bottom: 4px;
+}
+
+.page-banner p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.95rem;
+    color: #4B5563;
+}
+
+/* Menu Grid (12+ items) */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.menu-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E0D8;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 195px;
+    object-fit: cover;
+    border-bottom: 1px solid #E5E0D8;
+}
+
+.menu-card-body {
+    padding: 16px 18px 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.menu-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.category-badge {
+    background-color: #ECFDF5;
+    color: #1B4332;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid #A7F3D0;
+}
+
+.price-tag {
+    color: #D97706;
+    font-size: 1.05rem;
+    font-weight: bold;
+}
+
+.menu-card h3 {
+    font-size: 1.12rem;
+    color: #1F2937;
+    margin-bottom: 6px;
+}
+
+.menu-card p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.88rem;
+    color: #4B5563;
+}
+
+/* Administration Grid (6 people) */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.team-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E0D8;
+    border-radius: 14px;
+    padding: 22px 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.team-card img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #D97706;
+    margin-bottom: 14px;
+}
+
+.team-card h3 {
+    font-size: 1.15rem;
+    color: #1B4332;
+    margin-bottom: 4px;
+}
+
+.designation {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.86rem;
+    font-weight: bold;
+    color: #D97706;
+    margin-bottom: 10px;
+}
+
+.team-card p.bio {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.88rem;
+    color: #4B5563;
+}
+
+/* Contact Us Layout */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.contact-panel {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E0D8;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.contact-panel h3 {
+    font-size: 1.25rem;
+    color: #1B4332;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #FDE68A;
+}
+
+.info-block {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 16px;
+    font-size: 0.94rem;
+    color: #374151;
+}
+
+.info-block strong {
+    display: block;
+    color: #1B4332;
+    margin-bottom: 3px;
+}
+
+.form-group {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: bold;
+    color: #1F2937;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.92rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #1B4332;
+}
+
+.success-banner {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ECFDF5;
+    border: 1px solid #6EE7B7;
+    color: #065F46;
+    padding: 12px 14px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 0.92rem;
+    font-weight: bold;
+}
+
+/* Footer */
+.site-footer {
+    border-top: 2px solid #D97706;
+    padding-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+    color: #4B5563;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    color: #1B4332;
+}
+
+.footer-brand img {
+    width: 34px;
+    height: 34px;
+}
+
+.footer-credit strong {
+    color: #1B4332;
+}
+
+@media (max-width: 880px) {
+    .home-grid,
+    .menu-grid,
+    .team-grid,
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}

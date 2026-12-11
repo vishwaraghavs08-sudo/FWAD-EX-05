@@ -1,0 +1,70 @@
+{% extends 'restaurant/base.html' %}
+
+{% block title %}{{ restaurant_name }} - Contact Us{% endblock %}
+
+{% block content %}
+<section class="page-banner">
+    <h2>Contact Us &amp; Table Reservations</h2>
+    <p>Reach out for dining reservations, private events, or catering inquiries.</p>
+</section>
+
+<section class="contact-layout">
+    <div class="contact-panel">
+        <h3>Restaurant Address &amp; Details</h3>
+
+        <div class="info-block">
+            <strong>Address</strong>
+            No. 42, Spice Garden Avenue, Anna Nagar East,<br>
+            Chennai, Tamil Nadu - 600102
+        </div>
+
+        <div class="info-block">
+            <strong>Phone</strong>
+            +91 44 2628 4510<br>
+            +91 98401 77234 (Reservations Desk)
+        </div>
+
+        <div class="info-block">
+            <strong>E-Mail</strong>
+            reservations@spiceandember.in<br>
+            support@spiceandember.in
+        </div>
+
+        <div class="info-block">
+            <strong>Opening Hours</strong>
+            Monday - Friday: 11:00 AM - 10:00 PM<br>
+            Saturday: 10:00 AM - 11:00 PM<br>
+            Sunday: 10:00 AM - 9:30 PM
+        </div>
+    </div>
+
+    <div class="contact-panel">
+        <h3>Book a Table / Send an Inquiry</h3>
+        {% if submitted %}
+        <div class="success-banner">
+            Thank you{% if guest_name %}, {{ guest_name }}{% endif %}! Your reservation inquiry has been received.
+        </div>
+        {% endif %}
+        <form method="post">
+            {% csrf_token %}
+            <div class="form-group">
+                <label for="id_name">Full Name</label>
+                <input id="id_name" type="text" name="name" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+                <label for="id_email">Email Address</label>
+                <input id="id_email" type="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+                <label for="id_phone">Phone Number</label>
+                <input id="id_phone" type="tel" name="phone" placeholder="+91 98765 43210" required>
+            </div>
+            <div class="form-group">
+                <label for="id_message">Message / Reservation Details</label>
+                <textarea id="id_message" name="message" rows="4" placeholder="Date, party size, or dietary notes..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Submit Request</button>
+        </form>
+    </div>
+</section>
+{% endblock %}

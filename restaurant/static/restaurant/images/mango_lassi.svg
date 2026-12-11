@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+
+    <linearGradient id="bg_mango_lassi.svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#713F12"/>
+      <stop offset="100%" stop-color="#422006"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#bg_mango_lassi.svg)"/>
+  <ellipse cx="300" cy="238" rx="175" ry="155" fill="#000000" fill-opacity="0.18"/>
+  <circle cx="300" cy="225" r="160" fill="#FBBF24" stroke="#D97706" stroke-width="5"/>
+  
+  <rect x="230" y="95" width="140" height="250" rx="22" fill="#FFFBEB" stroke="#CBD5E1" stroke-width="5"/>
+  <rect x="240" y="135" width="120" height="198" rx="14" fill="#F59E0B"/>
+  <ellipse cx="300" cy="135" rx="60" ry="14" fill="#FDE047"/>
+  <line x1="335" y1="65" x2="305" y2="175" stroke="#15803D" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="290" cy="133" r="6" fill="#DC2626"/>
+  <circle cx="315" cy="136" r="5" fill="#16A34A"/>
+</svg>

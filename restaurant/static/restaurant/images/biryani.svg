@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+
+    <linearGradient id="bg_biryani.svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B1D0E"/>
+      <stop offset="100%" stop-color="#1E0F07"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#bg_biryani.svg)"/>
+  <ellipse cx="300" cy="238" rx="175" ry="155" fill="#000000" fill-opacity="0.18"/>
+  <circle cx="300" cy="225" r="160" fill="#B45309" stroke="#D97706" stroke-width="5"/>
+  
+  <circle cx="300" cy="225" r="135" fill="#FDE68A"/>
+  <circle cx="270" cy="200" r="24" fill="#D97706"/>
+  <circle cx="330" cy="210" r="26" fill="#B45309"/>
+  <circle cx="295" cy="255" r="22" fill="#92400E"/>
+  <ellipse cx="265" cy="180" rx="18" ry="8" fill="#15803D" transform="rotate(-25 265 180)"/>
+  <ellipse cx="340" cy="245" rx="16" ry="7" fill="#16A34A" transform="rotate(35 340 245)"/>
+  <circle cx="240" cy="240" r="9" fill="#FEF9C3"/>
+  <circle cx="355" cy="190" r="9" fill="#FEF9C3"/>
+</svg>

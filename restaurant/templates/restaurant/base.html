@@ -1,0 +1,44 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{{ restaurant_name }} Restaurant{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'restaurant/css/style.css' %}">
+</head>
+<body>
+    <div class="site-container">
+        <header class="site-header">
+            <img src="{% static 'restaurant/images/logo.svg' %}" alt="{{ restaurant_name }} Logo" class="site-logo">
+            <div class="brand-text">
+                <h1>{{ restaurant_name }}</h1>
+                <p>Coastal &amp; South Indian Kitchen</p>
+            </div>
+        </header>
+
+        <nav class="navbar" aria-label="Primary Navigation">
+            <ul>
+                <li><a href="{% url 'home' %}" class="{% if active_page == 'home' %}active{% endif %}">Home</a></li>
+                <li><a href="{% url 'menu' %}" class="{% if active_page == 'menu' %}active{% endif %}">Menu</a></li>
+                <li><a href="{% url 'administration' %}" class="{% if active_page == 'administration' %}active{% endif %}">Administration</a></li>
+                <li><a href="{% url 'contact' %}" class="{% if active_page == 'contact' %}active{% endif %}">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            {% block content %}{% endblock %}
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-brand">
+                <img src="{% static 'restaurant/images/logo.svg' %}" alt="{{ restaurant_name }} Emblem">
+                <span>&copy; 2026 {{ restaurant_name }} Restaurant</span>
+            </div>
+            <div class="footer-credit">
+                Designed and Developed by <strong>{{ student_name }}</strong> ({{ register_number }})
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
